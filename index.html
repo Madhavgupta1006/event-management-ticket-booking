@@ -1,198 +1,182 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Event Management & Ticket Booking</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evently | Discover Events</title>
 
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/index.css">
 </head>
 
 <body>
 
-    <!-- Navigation Bar -->
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="events.html">Events</a>
-        <a href="organizers.html">Organizers</a>
-        <a href="venues.html">Venues</a>
-        <a href="tickets.html">Tickets</a>
-        <a href="auth.html">Login</a>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <a href="index.html" class="logo">EVENTLY<span>.</span></a>
+
+        <div class="nav-links">
+            <a href="index.html" class="active">Home</a>
+            <a href="events.html">Events</a>
+            <a href="organizers.html">Organizers</a>
+            <a href="venues.html">Venues</a>
+            <a href="auth.html" class="login-btn">Login</a>
+        </div>
     </nav>
 
-
     <!-- Hero Section -->
-    <section class="hero">
-
+    <header class="hero">
         <div class="hero-content">
 
-            <h1>Discover. Book. Experience.</h1>
+            <p class="tagline">YOUR NEXT EXPERIENCE STARTS HERE</p>
 
-            <p>
-                Discover amazing events, explore event details,
-                and book your tickets with ease.
+            <h1 id="mainHeading">Discover Events.<br>
+                <span>Create Memories.</span>
+            </h1>
+
+            <p class="hero-description">
+                From live concerts to technology conferences,
+                find exciting events and make every moment count.
             </p>
 
-            <a href="events.html">Explore Events</a>
+            <a href="events.html" class="primary-btn" id="exploreBtn">
+                Explore Events <span>→</span>
+            </a>
 
+            <div class="hero-stats">
+                <div>
+                    <h3>50+</h3>
+                    <p>Events to Explore</p>
+                </div>
+                <div>
+                    <h3>20+</h3>
+                    <p>Event Categories</p>
+                </div>
+                <div>
+                    <h3>Easy</h3>
+                    <p>Booking Experience</p>
+                </div>
+            </div>
         </div>
 
-    </section>
+        <div class="hero-image">
+            <img
+                src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=1200&q=85"
+                alt="People enjoying a live event">
 
-
-    <!-- About Section -->
-    <section class="about">
-
-        <h2>About Our Platform</h2>
-
-        <p>
-            Our platform provides an organized way to discover events,
-            view event information, check ticket details, and access
-            the ticket booking interface.
-        </p>
-
-    </section>
-
-
-    <!-- Features Section -->
-    <section class="features">
-
-        <h2>Our Features</h2>
-
-        <div class="feature-list">
-
-            <div class="feature-box">
-                <h3>Browse Events</h3>
-                <p>Explore different upcoming events.</p>
+            <div class="image-label">
+                <span class="live-dot"></span>
+                Discover your next event
             </div>
+        </div>
+    </header>
 
-            <div class="feature-box">
-                <h3>Event Details</h3>
-                <p>View complete information about events.</p>
-            </div>
+    <!-- Features -->
+    <section class="features section">
+        <div class="section-heading">
+            <p class="eyebrow">WHAT WE OFFER</p>
+            <h2>Everything you need, <span>in one place.</span></h2>
+            <p>Explore events and find the experience that matches your interests.</p>
+        </div>
 
-            <div class="feature-box">
+        <div class="feature-grid">
+            <article class="feature-card">
+                <div class="feature-icon">🎭</div>
+                <h3>Discover Events</h3>
+                <p>Explore concerts, conferences, sports and other exciting events.</p>
+            </article>
+
+            <article class="feature-card">
+                <div class="feature-icon">🎟️</div>
                 <h3>Ticket Information</h3>
-                <p>Check available ticket types and details.</p>
-            </div>
+                <p>View ticket categories and prices before moving to booking.</p>
+            </article>
 
-            <div class="feature-box">
-                <h3>Easy Booking</h3>
-                <p>Access a simple and organized booking interface.</p>
-            </div>
+            <article class="feature-card">
+                <div class="feature-icon">📍</div>
+                <h3>Explore Venues</h3>
+                <p>Find event locations and learn more about the organizers.</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- Popular Events -->
+    <section class="popular section">
+        <div class="section-heading">
+            <p class="eyebrow">HANDPICKED FOR YOU</p>
+            <h2>Explore popular <span>events.</span></h2>
+            <p>A few event highlights to get you started.</p>
+        </div>
+
+        <div class="event-grid">
+
+            <article class="event-card">
+                <img
+                    src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=800&q=80"
+                    alt="Live music concert">
+
+                <div class="event-info">
+                    <span class="category">MUSIC</span>
+                    <h3>Live Music Night</h3>
+                    <p>📍 City Auditorium</p>
+                    <a href="event-details.html">View Details →</a>
+                </div>
+            </article>
+
+            <article class="event-card">
+                <img
+                    src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=800&q=80"
+                    alt="Technology conference">
+
+                <div class="event-info">
+                    <span class="category">TECHNOLOGY</span>
+                    <h3>Tech Conference</h3>
+                    <p>📍 Convention Center</p>
+                    <a href="event-details.html">View Details →</a>
+                </div>
+            </article>
+
+            <article class="event-card">
+                <img
+                    src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=800&q=80"
+                    alt="Sports event">
+
+                <div class="event-info">
+                    <span class="category">SPORTS</span>
+                    <h3>Sports Meet</h3>
+                    <p>📍 Sports Complex</p>
+                    <a href="event-details.html">View Details →</a>
+                </div>
+            </article>
 
         </div>
 
-    </section>
-
-
-    <!-- Popular Events Section -->
-    <section class="popular-events">
-
-        <h2>Popular Events</h2>
-
-        <div class="event-container">
-
-            <div class="event-card">
-                <h3>Music Night</h3>
-                <p>📅 25 September 2026</p>
-                <p>📍 City Auditorium</p>
-                <p>🎵 Music & Entertainment</p>
-
-                <a href="event-details.html">View Details</a>
-            </div>
-
-
-            <div class="event-card">
-                <h3>Tech Conference</h3>
-                <p>📅 30 September 2026</p>
-                <p>📍 Convention Center</p>
-                <p>💻 Technology</p>
-
-                <a href="event-details.html">View Details</a>
-            </div>
-
-
-            <div class="event-card">
-                <h3>Sports Meet</h3>
-                <p>📅 5 October 2026</p>
-                <p>📍 Sports Complex</p>
-                <p>🏆 Sports</p>
-
-                <a href="event-details.html">View Details</a>
-            </div>
-
+        <div class="center-btn">
+            <a href="events.html" class="secondary-btn">View All Events →</a>
         </div>
-
     </section>
-
-
-    <!-- Why Choose Us Section -->
-    <section class="why-us">
-
-        <h2>Why Choose Our Platform?</h2>
-
-        <div class="why-container">
-
-            <div class="why-card">
-                <h3>🎫 Easy Ticket Booking</h3>
-
-                <p>
-                    Explore events and access a simple
-                    ticket booking interface.
-                </p>
-            </div>
-
-
-            <div class="why-card">
-                <h3>📅 Discover Events</h3>
-
-                <p>
-                    Find upcoming events and view important
-                    event information.
-                </p>
-            </div>
-
-
-            <div class="why-card">
-                <h3>📍 Event Information</h3>
-
-                <p>
-                    Get information about venues, organizers
-                    and event details.
-                </p>
-            </div>
-
-        </div>
-
-    </section>
-
 
     <!-- Call To Action -->
     <section class="cta">
+        <div>
+            <p class="eyebrow">MAKE IT MEMORABLE</p>
+            <h2>Your next great experience is waiting.</h2>
+            <p>Browse events and discover something exciting.</p>
+        </div>
 
-        <h2>Ready to Explore Events?</h2>
-
-        <p>
-            Find an event that interests you and explore
-            the available ticket options.
-        </p>
-
-        <a href="events.html">Browse All Events</a>
-
+        <a href="events.html" class="primary-btn">Find Events →</a>
     </section>
 
-
     <!-- Footer -->
-    <footer>
-
-        <p>
+    <footer class="footer">
+        <a href="index.html" class="logo">EVENTLY<span>.</span></a>
+        <p>Discover events. Create memories.</p>
+        <p class="copyright">
             © 2026 Event Management & Ticket Booking Platform
         </p>
-
-        <p>
-            HTML & CSS Project
-        </p>
-
     </footer>
+
+    <!-- JavaScript -->
+    <script src="js/index.js"></script>
 
 </body>
 </html>
